@@ -16,4 +16,16 @@ public class Student {
     public double average() {
         return marks;
     }
+
+public String grade() {
+    if (marks >= 80) {
+        return "A";
+    } else if (marks >= 70) {
+        return "B";
+    } else if (marks >= 60) {
+        return "C";
+    } else {
+        return "F";
+    }
+}
 }
